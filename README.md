@@ -1,3 +1,10 @@
+## 👥 Integrantes del Equipo
+- **Alejandro Galindo**
+- **Daniel Luque** 
+- **Andres Mancera** 
+
+---
+
 # Comandos Básicos de Git y GitHub ​🤯
 
 # Que es Git Hub 👀​
@@ -23,13 +30,6 @@ GitHub es una plataforma en línea que sirve para guardar, compartir y trabajar 
 - Git = es la herramienta que controla versiones en tu PC.
 
 - GitHub = es el sitio web donde subes esos proyectos para colaborar y compartir.
-
-## 👥 Integrantes del Equipo
-- **Daniel Luque** 
-- **Alejandro Galindo**
-- **Andres Mancera** 
-
----
 
 ## 🔧 Comandos Esenciales de Git y GitHub
 
